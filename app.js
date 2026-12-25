@@ -86,7 +86,7 @@ function setMode(m) {
   $('loginIntro').textContent = m === 'apply'
     ? 'Okulunuzu kaydedin. Yönetici onayından sonra panele erişebilirsiniz.'
     : 'E-posta adresiniz ve şifrenizle giriş yapın.';
-  $('loginSubmit').textContent = m === 'apply' ? 'Başvuruyu gönder →' : 'Giriş yap →';
+  $('loginSubmit').textContent = m === 'apply' ? 'Başvuruyu gönder' : 'Giriş yap';
   $('loginPass').autocomplete = m === 'apply' ? 'new-password' : 'current-password';
   showLoginMsg('');
 }
